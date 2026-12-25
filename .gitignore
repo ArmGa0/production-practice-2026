@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+case_3_synaptic_hypotheses/data/db/
+*.zip
