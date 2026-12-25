@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#163250" font-size="17">
+<text x="24" y="34" font-size="23" font-weight="bold">Первая полная оплата в следующие 30 дней</text>
+<text x="24" y="66">Просмотры</text><text x="735" y="66">Доля</text>
+<text x="825" y="66">Оплатили / всего</text>
+<path d="M175.0 78 V341" stroke="#d7e1eb"/>
+<text x="175.0" y="366" text-anchor="middle">0,00%</text>
+<path d="M279.4 78 V341" stroke="#d7e1eb"/>
+<text x="279.4" y="366" text-anchor="middle">0,12%</text>
+<path d="M383.8 78 V341" stroke="#d7e1eb"/>
+<text x="383.8" y="366" text-anchor="middle">0,24%</text>
+<path d="M488.2 78 V341" stroke="#d7e1eb"/>
+<text x="488.2" y="366" text-anchor="middle">0,36%</text>
+<path d="M592.6 78 V341" stroke="#d7e1eb"/>
+<text x="592.6" y="366" text-anchor="middle">0,47%</text>
+<path d="M697.0 78 V341" stroke="#d7e1eb"/>
+<text x="697.0" y="366" text-anchor="middle">0,59%</text>
+<text x="24" y="105">1</text>
+<path d="M277.2546379487035 99 H332.4645133420131" stroke="#4684ac" stroke-width="4"/>
+<circle cx="301.8958719121469" cy="99" r="7" fill="#054d79"/>
+<text x="727" y="105" font-weight="bold">0,144%</text>
+<text x="972" y="105" text-anchor="end">82 / 56983</text>
+<text x="24" y="149">2–5</text>
+<path d="M330.25219316632797 143 H390.0807343359101" stroke="#4684ac" stroke-width="4"/>
+<circle cx="357.73916316845384" cy="143" r="7" fill="#054d79"/>
+<text x="727" y="149" font-weight="bold">0,207%</text>
+<text x="972" y="149" text-anchor="end">144 / 69488</text>
+<text x="24" y="193">6–20</text>
+<path d="M397.79690279614033 187 H481.9161012604342" stroke="#4684ac" stroke-width="4"/>
+<circle cx="436.5056118595668" cy="187" r="7" fill="#054d79"/>
+<text x="727" y="193" font-weight="bold">0,297%</text>
+<text x="972" y="193" text-anchor="end">149 / 50244</text>
+<text x="24" y="237">21–50</text>
+<path d="M378.06929031199047 231 H515.5366064257692" stroke="#4684ac" stroke-width="4"/>
+<circle cx="437.99510825958043" cy="231" r="7" fill="#054d79"/>
+<text x="727" y="237" font-weight="bold">0,298%</text>
+<text x="972" y="237" text-anchor="end">57 / 19112</text>
+<text x="24" y="281">51–100</text>
+<path d="M344.36718667875766 275 H555.9281795594125" stroke="#4684ac" stroke-width="4"/>
+<circle cx="429.06255333881285" cy="275" r="7" fill="#054d79"/>
+<text x="727" y="281" font-weight="bold">0,288%</text>
+<text x="972" y="281" text-anchor="end">23 / 7983</text>
+<text x="24" y="325">101+</text>
+<path d="M373.443372053271 319 H658.3333333333333" stroke="#4684ac" stroke-width="4"/>
+<circle cx="484.8103124418825" cy="319" r="7" fill="#054d79"/>
+<text x="727" y="325" font-weight="bold">0,351%</text>
+<text x="972" y="325" text-anchor="end">19 / 5408</text>
+<text x="24" y="400" fill="#425b70">Просмотры за первые 30 дней. Отрезки показывают 95%-е интервалы Уилсона.</text></g></svg>

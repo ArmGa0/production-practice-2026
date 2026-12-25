@@ -1,0 +1,142 @@
+{
+  "start": "2025-04-17 12:23:38.983054",
+  "end": "2026-09-29 11:42:30.500979",
+  "trial_cutoff": "2026-09-22 11:42:30.500979",
+  "repeat_cutoff": "2026-08-25 11:42:30.500979",
+  "orders": 136006,
+  "users": 41240,
+  "zero_full_orders": 255,
+  "groups": {
+    "after": 12437,
+    "direct": 6702,
+    "before": 145
+  },
+  "monthly": {
+    "2025-12": {
+      "after": 1034,
+      "direct": 81,
+      "before": 6
+    },
+    "2026-03": {
+      "after": 1223,
+      "direct": 93,
+      "before": 11
+    },
+    "2026-02": {
+      "after": 676,
+      "direct": 69,
+      "before": 4
+    },
+    "2025-07": {
+      "after": 183,
+      "before": 3,
+      "direct": 6
+    },
+    "2026-04": {
+      "after": 1037,
+      "direct": 87,
+      "before": 3
+    },
+    "2026-01": {
+      "after": 666,
+      "direct": 37,
+      "before": 3
+    },
+    "2026-05": {
+      "after": 1015,
+      "direct": 913,
+      "before": 50
+    },
+    "2026-06": {
+      "after": 953,
+      "direct": 711,
+      "before": 14
+    },
+    "2025-11": {
+      "direct": 30,
+      "after": 448,
+      "before": 3
+    },
+    "2025-09": {
+      "after": 311,
+      "direct": 16,
+      "before": 3
+    },
+    "2026-07": {
+      "after": 1022,
+      "direct": 1097,
+      "before": 23
+    },
+    "2025-10": {
+      "after": 267,
+      "before": 3,
+      "direct": 16
+    },
+    "2025-08": {
+      "direct": 18,
+      "after": 321,
+      "before": 1
+    },
+    "2025-06": {
+      "after": 55,
+      "direct": 8,
+      "before": 4
+    },
+    "2025-04": {
+      "direct": 3
+    },
+    "2026-09": {
+      "after": 1948,
+      "direct": 2029
+    },
+    "2026-08": {
+      "after": 1278,
+      "direct": 1487,
+      "before": 14
+    },
+    "2025-05": {
+      "direct": 1
+    }
+  },
+  "trial": {
+    "paid_trial_users": 22193,
+    "eligible": 21330,
+    "converted": 11284,
+    "not_converted": 10046,
+    "failed_in_window": 6022,
+    "already_paid": 136
+  },
+  "plans": {
+    "after": {
+      "lite": 12090,
+      "senior": 347,
+      "long": 45,
+      "month": 12392,
+      "unknown_period": 0,
+      "repeat_eligible": 10174,
+      "repeated": 6305
+    },
+    "direct": {
+      "lite": 5632,
+      "senior": 1070,
+      "long": 210,
+      "month": 6492,
+      "unknown_period": 0,
+      "repeat_eligible": 4294,
+      "repeated": 2843,
+      "trial_attempt_before_full": 309
+    }
+  },
+  "time_after_trial_median_h": 72.02669788388889,
+  "time_after_trial_near_72h": 9658,
+  "join": {
+    "rows": 69968,
+    "linked": 69968,
+    "non_paid": 1,
+    "user_mismatch": 29,
+    "product_mismatch": 27,
+    "users": 29046,
+    "orders_with_multiple_subs": 6,
+    "paid_orders_without_sub": 3
+  }
+}
